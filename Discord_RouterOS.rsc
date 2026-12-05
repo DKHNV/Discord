@@ -35,7 +35,6 @@ add list=discord address=34.4.28.0/23 comment=discord
 add list=discord address=34.54.86.0/24 comment=discord
 add list=discord address=34.54.137.0/24 comment=discord
 add list=discord address=34.102.239.0/24 comment=discord
-add list=discord address=34.110.180.0/24 comment=discord
 add list=discord address=34.126.224.0/24 comment=discord
 add list=discord address=34.126.226.0/24 comment=discord
 add list=discord address=34.128.137.0/24 comment=discord
@@ -175,7 +174,7 @@ add list=discord address=35.217.56.0/22 comment=discord
 add list=discord address=35.217.60.0/22 comment=discord
 add list=discord address=54.175.58.0/24 comment=discord
 add list=discord address=100.24.90.0/24 comment=discord
-add list=discord address=104.18.30.0/23 comment=discord
+add list=discord address=104.18.28.0/23 comment=discord
 add list=discord address=104.18.35.0/24 comment=discord
 add list=discord address=104.18.48.0/24 comment=discord
 add list=discord address=104.18.52.0/24 comment=discord
