@@ -88,4 +88,7 @@ santiago11048.discord.gg
 santiago11049.discord.gg
 santiago11050.discord.gg
 santiago11051.discord.gg
+southafrica12000.discord.gg
+southafrica12001.discord.gg
+southafrica12002.discord.gg
 us-west50000.discord.gg
