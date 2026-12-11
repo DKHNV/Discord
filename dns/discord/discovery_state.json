@@ -2,27 +2,27 @@
   "sources": {
     "certspotter": {
       "discord.com": {
-        "after": 18943085720,
+        "after": 18957588531,
         "caught_up": false,
-        "last_poll": "2026-12-10T23:31:05Z"
+        "last_poll": "2026-12-11T15:46:47Z"
       },
       "discord.gg": {
         "after": 18884522461,
         "caught_up": true,
-        "last_poll": "2026-12-10T23:31:05Z"
+        "last_poll": "2026-12-11T15:46:47Z"
       },
       "discordapp.com": {
         "after": 18436649613,
         "caught_up": true,
-        "last_poll": "2026-12-10T23:31:05Z"
+        "last_poll": "2026-12-11T15:46:47Z"
       },
       "discordapp.net": {
         "after": 18840891958,
         "caught_up": true,
-        "last_poll": "2026-12-10T23:31:05Z"
+        "last_poll": "2026-12-11T15:46:47Z"
       }
     }
   },
-  "updated_at": "2026-12-10T23:31:05Z",
+  "updated_at": "2026-12-11T15:46:47Z",
   "version": 2
 }
