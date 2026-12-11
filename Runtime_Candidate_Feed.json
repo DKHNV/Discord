@@ -11,7 +11,7 @@
       "last_external_at": "2026-12-07T16:17:49Z",
       "last_observed": "2026-12-07T16:25:26Z",
       "observation_count": 4281,
-      "presence_cycles": 28507,
+      "presence_cycles": 28576,
       "reactivation_count": 12,
       "seen_dates": [
         "2026-08-29",
@@ -130,7 +130,7 @@
       "last_external_at": "2026-12-07T06:21:52Z",
       "last_observed": "2026-12-07T06:23:03Z",
       "observation_count": 3,
-      "presence_cycles": 1740,
+      "presence_cycles": 1809,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-11-13",
@@ -150,7 +150,7 @@
       "last_external_at": "2026-12-05T11:32:59Z",
       "last_observed": "2026-12-05T11:35:40Z",
       "observation_count": 4,
-      "presence_cycles": 1887,
+      "presence_cycles": 1956,
       "reactivation_count": 1,
       "seen_dates": [
         "2026-10-18",
@@ -256,7 +256,7 @@
       "last_external_at": "2026-12-10T18:48:36Z",
       "last_observed": "2026-12-10T20:30:39Z",
       "observation_count": 450,
-      "presence_cycles": 19442,
+      "presence_cycles": 19511,
       "reactivation_count": 22,
       "seen_dates": [
         "2026-08-31",
@@ -326,7 +326,7 @@
       "last_external_at": "2026-12-09T15:44:11Z",
       "last_observed": "2026-12-09T16:22:39Z",
       "observation_count": 328,
-      "presence_cycles": 16954,
+      "presence_cycles": 17023,
       "reactivation_count": 22,
       "seen_dates": [
         "2026-08-30",
@@ -393,7 +393,7 @@
       "last_external_at": "2026-12-09T20:23:02Z",
       "last_observed": "2026-12-09T20:42:51Z",
       "observation_count": 427,
-      "presence_cycles": 19608,
+      "presence_cycles": 19677,
       "reactivation_count": 20,
       "seen_dates": [
         "2026-08-29",
@@ -454,17 +454,17 @@
       "suffix": "discord.gg"
     },
     {
-      "active_cycles": 542,
+      "active_cycles": 543,
       "candidate_id": "5df97beb7f8ea7f47cc80b538d19d354140efea3e3267b211141ddfa7f900d25",
       "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-08-29T15:29:51Z",
       "hostname": "gateway.discord.gg",
       "id_version": 1,
-      "last_external_at": "2026-12-10T17:16:59Z",
-      "last_observed": "2026-12-10T18:28:24Z",
-      "observation_count": 1070,
-      "presence_cycles": 28512,
+      "last_external_at": "2026-12-11T15:17:06Z",
+      "last_observed": "2026-12-11T15:17:18Z",
+      "observation_count": 1071,
+      "presence_cycles": 28581,
       "reactivation_count": 8,
       "seen_dates": [
         "2026-08-29",
@@ -566,7 +566,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "state": "observed",
       "suffix": "discord.gg"
@@ -582,7 +583,7 @@
       "last_external_at": "2026-12-05T11:23:21Z",
       "last_observed": "2026-12-05T11:25:30Z",
       "observation_count": 500,
-      "presence_cycles": 25602,
+      "presence_cycles": 25671,
       "reactivation_count": 28,
       "seen_dates": [
         "2026-08-29",
@@ -683,7 +684,7 @@
       "last_external_at": "2026-12-07T08:15:33Z",
       "last_observed": "2026-12-07T08:20:16Z",
       "observation_count": 845,
-      "presence_cycles": 26723,
+      "presence_cycles": 26792,
       "reactivation_count": 24,
       "seen_dates": [
         "2026-08-29",
@@ -799,7 +800,7 @@
       "last_external_at": "2026-12-07T06:20:51Z",
       "last_observed": "2026-12-07T06:23:03Z",
       "observation_count": 7,
-      "presence_cycles": 2585,
+      "presence_cycles": 2654,
       "reactivation_count": 3,
       "seen_dates": [
         "2026-09-16",
@@ -811,17 +812,17 @@
       "suffix": "discord.gg"
     },
     {
-      "active_cycles": 121,
+      "active_cycles": 122,
       "candidate_id": "5715c0e238b3ddd4c3e69994d9092c9b645b382d60f32ca75081c9e8128d856c",
       "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-09-03T16:09:21Z",
       "hostname": "stable.dl2.discordapp.net",
       "id_version": 1,
-      "last_external_at": "2026-12-10T17:58:22Z",
-      "last_observed": "2026-12-10T18:28:24Z",
-      "observation_count": 101,
-      "presence_cycles": 8938,
+      "last_external_at": "2026-12-11T15:18:07Z",
+      "last_observed": "2026-12-11T15:22:28Z",
+      "observation_count": 102,
+      "presence_cycles": 9007,
       "reactivation_count": 14,
       "seen_dates": [
         "2026-09-03",
@@ -846,23 +847,24 @@
         "2026-11-29",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "state": "observed",
       "suffix": "discordapp.net"
     },
     {
-      "active_cycles": 243,
+      "active_cycles": 244,
       "candidate_id": "4710bea3bc671f95f2e01f0d3c50d88d58a5c8b45c4db1c878c6cac7d58c46e7",
       "current_presence": true,
       "current_routing_status": "expired",
       "first_observed": "2026-08-29T21:11:31Z",
       "hostname": "status.discord.com",
       "id_version": 1,
-      "last_external_at": "2026-12-10T13:58:18Z",
-      "last_observed": "2026-12-10T15:14:49Z",
-      "observation_count": 353,
-      "presence_cycles": 28255,
+      "last_external_at": "2026-12-11T15:18:04Z",
+      "last_observed": "2026-12-11T15:22:28Z",
+      "observation_count": 354,
+      "presence_cycles": 28324,
       "reactivation_count": 12,
       "seen_dates": [
         "2026-08-29",
@@ -959,7 +961,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "state": "observed",
       "suffix": "discord.com"
@@ -975,7 +978,7 @@
       "last_external_at": "2026-12-05T10:44:08Z",
       "last_observed": "2026-12-05T10:44:35Z",
       "observation_count": 1934,
-      "presence_cycles": 28485,
+      "presence_cycles": 28554,
       "reactivation_count": 14,
       "seen_dates": [
         "2026-08-29",
@@ -1082,8 +1085,8 @@
       "suffix": "discord.com"
     }
   ],
-  "content_hash": "22e8a6a9462d2571c0a57e7e278f33f61b418d01b94e9cfdaf1a34b43b2a5f75",
-  "generated_at": "2026-12-11T10:00:08Z",
+  "content_hash": "5e9a0047be9a4ea1b5018206795946868c869ae47f38096080a2a7f1ce0332d2",
+  "generated_at": "2026-12-11T15:53:08Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
