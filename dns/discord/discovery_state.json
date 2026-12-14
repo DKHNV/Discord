@@ -3,26 +3,26 @@
     "certspotter": {
       "discord.com": {
         "after": 18996408996,
-        "caught_up": false,
-        "last_poll": "2026-12-13T22:14:38Z"
+        "caught_up": true,
+        "last_poll": "2026-12-14T14:53:32Z"
       },
       "discord.gg": {
         "after": 18884522461,
         "caught_up": true,
-        "last_poll": "2026-12-13T22:14:38Z"
+        "last_poll": "2026-12-14T14:53:32Z"
       },
       "discordapp.com": {
         "after": 18436649613,
         "caught_up": true,
-        "last_poll": "2026-12-13T22:14:38Z"
+        "last_poll": "2026-12-14T14:53:32Z"
       },
       "discordapp.net": {
         "after": 18840891958,
         "caught_up": true,
-        "last_poll": "2026-12-13T22:14:38Z"
+        "last_poll": "2026-12-14T14:53:32Z"
       }
     }
   },
-  "updated_at": "2026-12-13T22:14:38Z",
+  "updated_at": "2026-12-14T14:53:32Z",
   "version": 2
 }
