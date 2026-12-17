@@ -4,25 +4,25 @@
       "discord.com": {
         "after": 19054590485,
         "caught_up": true,
-        "last_poll": "2026-12-17T13:45:24Z"
+        "last_poll": "2026-12-17T22:28:51Z"
       },
       "discord.gg": {
         "after": 19047375048,
         "caught_up": true,
-        "last_poll": "2026-12-17T13:45:24Z"
+        "last_poll": "2026-12-17T22:28:51Z"
       },
       "discordapp.com": {
         "after": 19069310527,
-        "caught_up": false,
-        "last_poll": "2026-12-17T13:45:24Z"
+        "caught_up": true,
+        "last_poll": "2026-12-17T22:28:51Z"
       },
       "discordapp.net": {
         "after": 18840891958,
         "caught_up": true,
-        "last_poll": "2026-12-17T13:45:24Z"
+        "last_poll": "2026-12-17T22:28:51Z"
       }
     }
   },
-  "updated_at": "2026-12-17T13:45:24Z",
+  "updated_at": "2026-12-17T22:28:51Z",
   "version": 2
 }
