@@ -327,7 +327,7 @@
       "suffix": "discord.gg"
     },
     {
-      "active_cycles": 271,
+      "active_cycles": 272,
       "candidate_id": "f1a2f5d85b9f191016a880b98058039e16454314d72d67b90060d088b6d7af41",
       "current_presence": true,
       "current_routing_status": "expired",
@@ -337,7 +337,7 @@
       "last_external_at": "2026-12-20T19:43:24Z",
       "last_observed": "2026-12-20T19:44:52Z",
       "observation_count": 355,
-      "presence_cycles": 19544,
+      "presence_cycles": 19614,
       "reactivation_count": 24,
       "seen_dates": [
         "2026-08-30",
@@ -484,7 +484,7 @@
       "last_external_at": "2026-12-20T14:48:43Z",
       "last_observed": "2026-12-20T14:51:12Z",
       "observation_count": 1150,
-      "presence_cycles": 31145,
+      "presence_cycles": 31215,
       "reactivation_count": 10,
       "seen_dates": [
         "2026-08-29",
@@ -842,7 +842,7 @@
       "suffix": "discord.gg"
     },
     {
-      "active_cycles": 187,
+      "active_cycles": 188,
       "candidate_id": "5715c0e238b3ddd4c3e69994d9092c9b645b382d60f32ca75081c9e8128d856c",
       "current_presence": true,
       "current_routing_status": "expired",
@@ -852,7 +852,7 @@
       "last_external_at": "2026-12-20T19:48:50Z",
       "last_observed": "2026-12-20T19:49:52Z",
       "observation_count": 173,
-      "presence_cycles": 11560,
+      "presence_cycles": 11630,
       "reactivation_count": 16,
       "seen_dates": [
         "2026-09-03",
@@ -902,7 +902,7 @@
       "last_external_at": "2026-12-20T14:48:46Z",
       "last_observed": "2026-12-20T14:51:12Z",
       "observation_count": 404,
-      "presence_cycles": 30878,
+      "presence_cycles": 30948,
       "reactivation_count": 13,
       "seen_dates": [
         "2026-08-29",
@@ -1132,8 +1132,8 @@
       "suffix": "discord.com"
     }
   ],
-  "content_hash": "f7b9af776970ecd5d635e404d8c53bc2de34a65c77a8671cc746e78e2d44c0b2",
-  "generated_at": "2026-12-20T22:00:06Z",
+  "content_hash": "9f4a52c23ec78268744876e7ccb347d6cbfccb8ca19d5f51d44c4df6d14f543e",
+  "generated_at": "2026-12-21T03:56:42Z",
   "hash_algorithm": "sha256",
   "history_scope": "since_analytics_start",
   "observer_id": "76e41c45-c36a-471f-9aa1-7db362959514",
